@@ -1,0 +1,8 @@
+{
+  "appId": "com.uzbsim.game",
+  "appName": "PARKING.U",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
